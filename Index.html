@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b2b">
+  <meta name="description" content="Trevor Ngugi — Web Developer building web and app systems for businesses in Kenya, including M-Pesa integrations and admin dashboards.">
+  <title>Trevor Ngugi | Web Developer</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#071B2B',
+            navy: '#0B2438',
+            emerald: '#10B981',
+            mist: '#F4F7F6'
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 24px 70px rgba(7, 27, 43, .10)'
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body { font-family: 'DM Sans', sans-serif; }
+    h1,h2,h3,.display { font-family: 'Manrope', sans-serif; }
+    .nav-glass { background: rgba(7, 27, 43, .91); backdrop-filter: blur(18px); }
+    .hero-grid {
+      background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+      background-size: 54px 54px;
+      mask-image: linear-gradient(to bottom, black, transparent 92%);
+    }
+    .glow { box-shadow: 0 0 0 8px rgba(16,185,129,.10), 0 0 60px rgba(16,185,129,.17); }
+    .project-card { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+    .project-card:hover { transform: translateY(-5px); box-shadow: 0 22px 55px rgba(7,27,43,.09); border-color: rgba(16,185,129,.55); }
+    .step-line { background: linear-gradient(90deg, #10B981 0%, #DCE7E3 100%); }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-emerald-100 selection:text-ink">
+
+  <!-- Navigation -->
+  <header class="fixed inset-x-0 top-0 z-50 nav-glass border-b border-white/10">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8" aria-label="Main navigation">
+      <a href="#home" class="display text-lg font-extrabold tracking-tight text-white">
+        Trevor<span class="text-emerald-400">.</span>
+      </a>
+      <button id="menuButton" class="rounded-lg border border-white/15 p-2 text-white md:hidden" aria-label="Toggle navigation" aria-expanded="false">
+        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+      </button>
+      <div id="navLinks" class="hidden absolute left-0 right-0 top-full border-b border-white/10 bg-ink px-5 py-5 md:static md:flex md:items-center md:gap-8 md:border-0 md:bg-transparent md:p-0">
+        <a class="nav-link block py-2 text-sm text-slate-300 transition hover:text-emerald-300 md:py-0" href="#projects">Projects</a>
+        <a class="nav-link block py-2 text-sm text-slate-300 transition hover:text-emerald-300 md:py-0" href="#skills">Skills</a>
+        <a class="nav-link block py-2 text-sm text-slate-300 transition hover:text-emerald-300 md:py-0" href="#how-i-work">How I Work</a>
+        <a class="nav-link block py-2 text-sm text-slate-300 transition hover:text-emerald-300 md:py-0" href="#contact">Contact</a>
+        <a href="https://wa.me/254741120459" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-bold text-ink transition hover:bg-emerald-400 md:mt-0">
+          WhatsApp <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="relative isolate overflow-hidden bg-ink pt-32 text-white sm:pt-40">
+      <div class="hero-grid absolute inset-0 -z-10"></div>
+      <div class="absolute -right-32 top-20 -z-10 h-96 w-96 rounded-full bg-emerald-500/10 blur-3xl"></div>
+      <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 pb-24 sm:px-8 lg:grid-cols-[1.15fr_.85fr] lg:gap-10 lg:pb-32">
+        <div class="reveal">
+          <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-emerald-400/10 px-4 py-2 text-xs font-semibold tracking-wide text-emerald-300">
+            <span class="h-2 w-2 rounded-full bg-emerald-400 glow"></span>
+            WEB DEVELOPER · JUJA, KENYA
+          </div>
+          <p class="mb-4 text-sm font-semibold uppercase tracking-[.24em] text-slate-400">Digital systems built around your business</p>
+          <h1 class="display max-w-3xl text-5xl font-extrabold leading-[1.08] tracking-tight sm:text-6xl lg:text-7xl">
+            Trevor Ngugi<span class="text-emerald-400">.</span>
+          </h1>
+          <h2 class="mt-5 text-2xl font-semibold text-slate-200 sm:text-3xl">Web Developer</h2>
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300 sm:text-xl">
+            I build web/apps systems for businesses in Kenya — M-Pesa integration, and admin dashboards.
+          </p>
+          <div class="mt-10 flex flex-col gap-3 sm:flex-row">
+            <a href="#projects" class="inline-flex items-center justify-center gap-3 rounded-full bg-emerald-500 px-7 py-4 text-sm font-bold text-ink shadow-lg shadow-emerald-950/20 transition hover:-translate-y-0.5 hover:bg-emerald-400">
+              View My Work <span aria-hidden="true">↓</span>
+            </a>
+            <a href="https://wa.me/254741120459" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 rounded-full border border-white/20 px-7 py-4 text-sm font-bold text-white transition hover:border-emerald-400 hover:bg-white/5">
+              WhatsApp Me <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="mt-14 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-white/10 pt-7 text-sm text-slate-400">
+            <span class="flex items-center gap-2"><span class="text-emerald-400">✦</span> Laravel & PHP</span>
+            <span class="flex items-center gap-2"><span class="text-emerald-400">✦</span> M-Pesa integrations</span>
+            <span class="flex items-center gap-2"><span class="text-emerald-400">✦</span> Business dashboards</span>
+          </div>
+        </div>
+
+        <!-- Profile photo: save your portrait as profile.jpg beside index.html -->
+        <div class="reveal relative mx-auto w-full max-w-md">
+          <div class="absolute -inset-5 rounded-[2rem] border border-emerald-400/20"></div>
+          <div class="relative rounded-[1.8rem] border border-white/10 bg-gradient-to-br from-[#12364A] to-[#0A1C2B] p-4 shadow-2xl shadow-black/30 sm:p-5">
+            <div class="mb-4 flex items-center justify-between px-1">
+              <span class="text-xs font-semibold uppercase tracking-[.2em] text-slate-400">Meet the developer</span>
+              <span class="flex items-center gap-2 text-xs font-medium text-emerald-300"><span class="h-2 w-2 rounded-full bg-emerald-400"></span> Based in Kenya</span>
+            </div>
+            <div class="relative overflow-hidden rounded-[1.35rem] border border-emerald-400/20 bg-[#102D40]">
+              <img src="profile.jpg" alt="Portrait of Trevor Ngugi" class="h-[390px] w-full object-cover object-center sm:h-[440px]" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="hidden min-h-[390px] w-full flex-col items-center justify-center px-8 text-center sm:min-h-[440px]">
+                <div class="flex h-24 w-24 items-center justify-center rounded-full border border-emerald-400/40 bg-emerald-400/10 text-4xl font-extrabold text-emerald-300">TN</div>
+                <p class="mt-6 text-lg font-bold text-white">Your photo goes here</p>
+                <p class="mt-2 max-w-xs text-sm leading-6 text-slate-400">Add your professional portrait and name it <span class="font-semibold text-emerald-300">profile.jpg</span>. Keep it in the same folder as index.html.</p>
+              </div>
+              <div class="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#071B2B]/90 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5"><p class="text-xs font-semibold uppercase tracking-[.2em] text-emerald-300">Web Developer</p><p class="display mt-1 text-2xl font-extrabold text-white">Trevor Ngugi</p></div>
+            </div>
+            <div class="flex items-center justify-between gap-3 px-1 pt-4"><div><p class="text-sm font-bold text-white">Building practical digital systems</p><p class="mt-1 text-xs text-slate-400">Laravel · M-Pesa · Business dashboards</p></div><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-emerald-400/30 text-xl text-emerald-300">↗</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="h-1 w-full bg-gradient-to-r from-transparent via-emerald-400 to-transparent opacity-70"></div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="bg-white py-24 sm:py-28">
+      <div class="mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[.65fr_1.35fr]">
+        <div class="reveal">
+          <p class="text-xs font-bold uppercase tracking-[.22em] text-emerald-600">A little about me</p>
+          <h2 class="display mt-4 text-4xl font-extrabold tracking-tight text-ink sm:text-5xl">Technology with a clear purpose.</h2>
+        </div>
+        <div class="reveal lg:pt-8">
+          <p class="max-w-3xl text-xl leading-9 text-slate-600">
+            I build web/apps systems for businesses in Kenya, with a focus on M-Pesa integration and admin dashboards. I work with Laravel, PHP, MySQL, JavaScript, Tailwind CSS, HTML/CSS, Git &amp; GitHub, Railway, M-Pesa Daraja API and REST APIs to create practical digital systems.
+          </p>
+          <div class="mt-8 h-px max-w-3xl bg-slate-200"></div>
+          <p class="mt-6 text-sm font-semibold text-ink">Based in Juja, Kiambu County, Kenya</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="bg-mist py-24 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="reveal mb-12 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[.22em] text-emerald-600">Selected work</p>
+            <h2 class="display mt-4 text-4xl font-extrabold tracking-tight text-ink sm:text-5xl">Projects</h2>
+          </div>
+          <p class="max-w-md text-base leading-7 text-slate-500">A selection of project work and development areas. Get in touch for more information.</p>
+        </div>
+        <div class="grid gap-5 md:grid-cols-2">
+          <article class="project-card reveal rounded-2xl border border-slate-200 bg-white p-7 sm:p-9">
+            <div class="flex items-start justify-between">
+              <span class="rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-bold text-emerald-700">Productivity</span>
+              <span class="text-2xl text-emerald-600">↗</span>
+            </div>
+            <h3 class="display mt-8 text-2xl font-bold text-ink">Task Manager</h3>
+            <p class="mt-3 leading-7 text-slate-600">A task management application designed to organise work, track tasks and keep day-to-day activities structured.</p>
+            <div class="mt-7 flex flex-wrap gap-2">
+              <span class="rounded-md bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-600">Laravel</span>
+              <span class="rounded-md bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-600">MySQL</span>
+            </div>
+            <p class="mt-5 text-xs font-semibold text-slate-400">GitHub link will be added when the project is finalised.</p>
+          </article>
+          <article class="project-card reveal rounded-2xl border border-slate-200 bg-white p-7 sm:p-9">
+            <div class="flex items-start justify-between">
+              <span class="rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-bold text-emerald-700">Stock operations</span>
+              <span class="text-2xl text-emerald-600">↗</span>
+            </div>
+            <h3 class="display mt-8 text-2xl font-bold text-ink">Inventory Management System</h3>
+            <p class="mt-3 leading-7 text-slate-600">An inventory management application focused on organising stock records and supporting inventory workflows.</p>
+            <div class="mt-7 flex flex-wrap gap-2">
+              <span class="rounded-md bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-600">Laravel</span>
+              <span class="rounded-md bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-600">MySQL</span>
+            </div>
+            <p class="mt-5 text-xs font-semibold text-slate-400">GitHub link will be added when the project is finalised.</p>
+          </article>
+          <article class="project-card reveal rounded-2xl border border-slate-200 bg-white p-7 sm:p-9">
+            <div class="flex items-start justify-between">
+              <span class="rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-bold text-emerald-700">Property management</span>
+              <span class="text-2xl text-emerald-600">↗</span>
+            </div>
+            <h3 class="display mt-8 text-2xl font-bold text-ink">Property Management System</h3>
+            <p class="mt-3 leading-7 text-slate-600">A property administration system concept for managing properties, units, tenants, rent and utilities.</p>
+            <div class="mt-7 flex flex-wrap gap-2">
+              <span class="rounded-md bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-600">Laravel</span>
+              <span class="rounded-md bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-600">MySQL</span>
+              <span class="rounded-md bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-600">Admin dashboard</span>
+            </div>
+          </article>
+        </div>
+        <p class="reveal mt-6 text-xs leading-6 text-slate-500">Project details will be expanded as each application is finalised. GitHub repository links will be added when they are ready to share.</p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="bg-white py-24 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="reveal max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-[.22em] text-emerald-600">Technical toolkit</p>
+          <h2 class="display mt-4 text-4xl font-extrabold tracking-tight text-ink sm:text-5xl">Skills &amp; technologies</h2>
+          <p class="mt-5 leading-7 text-slate-500">Tools and technologies I work with to build, connect and deploy web-based systems.</p>
+        </div>
+        <div class="reveal mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+          <div class="rounded-xl border border-slate-200 p-5 transition hover:border-emerald-400"><span class="text-xs font-semibold text-emerald-600">01</span><p class="mt-3 font-bold text-ink">Laravel</p></div>
+          <div class="rounded-xl border border-slate-200 p-5 transition hover:border-emerald-400"><span class="text-xs font-semibold text-emerald-600">02</span><p class="mt-3 font-bold text-ink">PHP</p></div>
+          <div class="rounded-xl border border-slate-200 p-5 transition hover:border-emerald-400"><span class="text-xs font-semibold text-emerald-600">03</span><p class="mt-3 font-bold text-ink">MySQL</p></div>
+          <div class="rounded-xl border border-slate-200 p-5 transition hover:border-emerald-400"><span class="text-xs font-semibold text-emerald-600">04</span><p class="mt-3 font-bold text-ink">JavaScript</p></div>
+          <div class="rounded-xl border border-slate-200 p-5 transition hover:border-emerald-400"><span class="text-xs font-semibold text-emerald-600">05</span><p class="mt-3 font-bold text-ink">Tailwind CSS</p></div>
+          <div class="rounded-xl border border-slate-200 p-5 transition hover:border-emerald-400"><span class="text-xs font-semibold text-emerald-600">06</span><p class="mt-3 font-bold text-ink">HTML/CSS</p></div>
+          <div class="rounded-xl border border-slate-200 p-5 transition hover:border-emerald-400"><span class="text-xs font-semibold text-emerald-600">07</span><p class="mt-3 font-bold text-ink">Git &amp; GitHub</p></div>
+          <div class="rounded-xl border border-slate-200 p-5 transition hover:border-emerald-400"><span class="text-xs font-semibold text-emerald-600">08</span><p class="mt-3 font-bold text-ink">Railway</p></div>
+          <div class="rounded-xl border border-slate-200 p-5 transition hover:border-emerald-400"><span class="text-xs font-semibold text-emerald-600">09</span><p class="mt-3 font-bold text-ink">M-Pesa Daraja API</p></div>
+          <div class="rounded-xl border border-slate-200 p-5 transition hover:border-emerald-400"><span class="text-xs font-semibold text-emerald-600">10</span><p class="mt-3 font-bold text-ink">REST APIs</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How I Work -->
+    <section id="how-i-work" class="overflow-hidden bg-ink py-24 text-white sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="reveal max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-[.22em] text-emerald-400">A straightforward process</p>
+          <h2 class="display mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">How I work</h2>
+          <p class="mt-5 leading-7 text-slate-400">A clear process from the first conversation to ongoing support.</p>
+        </div>
+        <div class="relative mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
+          <div class="absolute left-0 right-0 top-6 hidden h-px step-line lg:block"></div>
+          <div class="reveal relative"><div class="relative z-10 flex h-12 w-12 items-center justify-center rounded-full border border-emerald-400 bg-ink font-bold text-emerald-300">01</div><h3 class="mt-6 text-lg font-bold">We talk</h3><p class="mt-2 text-sm leading-6 text-slate-400">We talk on WhatsApp about your business.</p></div>
+          <div class="reveal relative"><div class="relative z-10 flex h-12 w-12 items-center justify-center rounded-full border border-emerald-400 bg-ink font-bold text-emerald-300">02</div><h3 class="mt-6 text-lg font-bold">I build</h3><p class="mt-2 text-sm leading-6 text-slate-400">I build a demo for you to see.</p></div>
+          <div class="reveal relative"><div class="relative z-10 flex h-12 w-12 items-center justify-center rounded-full border border-emerald-400 bg-ink font-bold text-emerald-300">03</div><h3 class="mt-6 text-lg font-bold">You review</h3><p class="mt-2 text-sm leading-6 text-slate-400">You test and give feedback.</p></div>
+          <div class="reveal relative"><div class="relative z-10 flex h-12 w-12 items-center justify-center rounded-full border border-emerald-400 bg-ink font-bold text-emerald-300">04</div><h3 class="mt-6 text-lg font-bold">We launch</h3><p class="mt-2 text-sm leading-6 text-slate-400">We deploy it live.</p></div>
+          <div class="reveal relative"><div class="relative z-10 flex h-12 w-12 items-center justify-center rounded-full border border-emerald-400 bg-ink font-bold text-emerald-300">05</div><h3 class="mt-6 text-lg font-bold">Ongoing support</h3><p class="mt-2 text-sm leading-6 text-slate-400">I support and maintain it.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="bg-mist py-24 sm:py-28">
+      <div class="mx-auto max-w-5xl px-5 sm:px-8">
+        <div class="reveal relative overflow-hidden rounded-[2rem] bg-white p-8 shadow-soft sm:p-14">
+          <div class="absolute -right-20 -top-24 h-64 w-64 rounded-full bg-emerald-100/70 blur-3xl"></div>
+          <div class="relative">
+            <p class="text-xs font-bold uppercase tracking-[.22em] text-emerald-600">Let's talk</p>
+            <h2 class="display mt-4 max-w-2xl text-4xl font-extrabold leading-tight tracking-tight text-ink sm:text-6xl">Have a business idea in mind?</h2>
+            <p class="mt-5 max-w-xl text-lg leading-8 text-slate-500">Let's talk about the system you need and how we can bring it to life.</p>
+            <a href="https://wa.me/254741120459" target="_blank" rel="noopener noreferrer" class="mt-9 inline-flex items-center gap-3 rounded-full bg-emerald-500 px-8 py-4 font-bold text-ink shadow-lg shadow-emerald-900/10 transition hover:-translate-y-1 hover:bg-emerald-400">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.8 11.8 0 0 0 12.13 0C5.6 0 .28 5.3.28 11.83c0 2.08.55 4.1 1.6 5.88L.18 24l6.45-1.69a11.9 11.9 0 0 0 5.5 1.36h.01c6.53 0 11.85-5.31 11.85-11.84 0-3.17-1.23-6.14-3.47-8.35ZM12.14 21.65a9.86 9.86 0 0 1-5.02-1.37l-.36-.21-3.83 1 1.02-3.73-.24-.38a9.82 9.82 0 0 1-1.51-5.13c0-5.47 4.46-9.92 9.94-9.92a9.86 9.86 0 0 1 7.02 2.91 9.86 9.86 0 0 1 2.9 7.03c0 5.47-4.46 9.92-9.92 9.92Zm5.45-7.43c-.3-.15-1.77-.87-2.05-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.68-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.5 1.7.64.72.23 1.37.2 1.88.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
+              Start a WhatsApp conversation <span aria-hidden="true">↗</span>
+            </a>
+            <div class="mt-12 grid gap-7 border-t border-slate-200 pt-8 sm:grid-cols-2">
+              <div><p class="text-xs font-bold uppercase tracking-widest text-slate-400">Email</p><a class="mt-2 inline-block font-semibold text-ink transition hover:text-emerald-600" href="mailto:trevorngugi440@gmail.com">trevorngugi440@gmail.com</a></div>
+              <div><p class="text-xs font-bold uppercase tracking-widest text-slate-400">Location</p><p class="mt-2 font-semibold text-ink">Juja, Kiambu County, Kenya</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-ink py-8 text-white">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-5 text-center sm:flex-row sm:px-8 sm:text-left">
+      <a href="#home" class="display font-extrabold tracking-tight">Trevor Ngugi<span class="text-emerald-400">.</span></a>
+      <p class="text-xs text-slate-400">© <span id="year"></span> Trevor Ngugi. All rights reserved.</p>
+      <a href="mailto:trevorngugi440@gmail.com" class="text-xs font-semibold text-slate-300 transition hover:text-emerald-300">Get in touch ↗</a>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/254741120459" target="_blank" rel="noopener noreferrer" aria-label="Chat with Trevor on WhatsApp" class="fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500 text-ink shadow-xl shadow-emerald-950/25 transition hover:scale-110 hover:bg-emerald-400">
+    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.8 11.8 0 0 0 12.13 0C5.6 0 .28 5.3.28 11.83c0 2.08.55 4.1 1.6 5.88L.18 24l6.45-1.69a11.9 11.9 0 0 0 5.5 1.36h.01c6.53 0 11.85-5.31 11.85-11.84 0-3.17-1.23-6.14-3.47-8.35ZM12.14 21.65a9.86 9.86 0 0 1-5.02-1.37l-.36-.21-3.83 1 1.02-3.73-.24-.38a9.82 9.82 0 0 1-1.51-5.13c0-5.47 4.46-9.92 9.94-9.92a9.86 9.86 0 0 1 7.02 2.91 9.86 9.86 0 0 1 2.9 7.03c0 5.47-4.46 9.92-9.92 9.92Zm5.45-7.43c-.3-.15-1.77-.87-2.05-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.68-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.5 1.7.64.72.23 1.37.2 1.88.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
+  </a>
+
+  <script>
+    // Mobile navigation
+    const menuButton = document.getElementById('menuButton');
+    const navLinks = document.getElementById('navLinks');
+    menuButton.addEventListener('click', () => {
+      const isOpen = !navLinks.classList.contains('hidden');
+      navLinks.classList.toggle('hidden');
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+    });
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.add('hidden');
+        menuButton.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Subtle scroll reveal
+    const revealItems = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealItems.forEach(item => observer.observe(item));
+    } else {
+      revealItems.forEach(item => item.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>
