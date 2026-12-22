@@ -55,7 +55,7 @@ Interested in working together or discussing a project?
 - **Email:** trevorngugi440@gmail.com
 - **WhatsApp:** [Contact me](https://wa.me/254741120459)
 - **Location:** Juja, Kiambu County, Kenya
-- **Portfolio:** https://truger101.github.io/
+- **Portfolio:** https://truger101.github.io/trevorngugi/
 
 ## Repository Structure
 
